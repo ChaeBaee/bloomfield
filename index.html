@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bloomfield — Neural network lab</title>
+    <meta
+      name="description"
+      content="Choose a class and tap the field to plant points. Train the model to see where it draws the boundary."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>Bloomfield<small>Neural network lab</small></header>
+      <h1>Teach the dots.</h1>
+      <p>
+        Choose a class and tap the field to plant points. Train the model to see
+        where it draws the boundary.
+      </p>
+      <section>
+        <canvas
+          id="art"
+          width="900"
+          height="660"
+          aria-label="Classification field"
+        ></canvas>
+        <aside>
+          <small>Training accuracy</small><strong id="score"></strong>
+          <div class="row">
+            <button id="a">● Mint</button><button id="b">◆ Plum</button>
+          </div>
+          <label
+            >Dataset<select id="data">
+              <option>Island</option>
+              <option>Crossroads</option>
+              <option>Blank</option>
+            </select></label
+          ><label
+            >Learning rate <output id="rate"></output
+            ><input
+              id="lr"
+              type="range"
+              min=".01"
+              max=".3"
+              step=".01"
+              value=".08" /></label
+          ><button id="train" class="primary">Train model</button>
+          <div class="row">
+            <button id="reset">Reset</button><button id="save">PNG ↓</button>
+          </div>
+        </aside>
+      </section>
+      <footer>
+        <span id="status" role="status"></span
+        ><a href="https://github.com/ChaeBaee/bloomfield">View source ↗</a>
+      </footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

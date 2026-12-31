@@ -1,0 +1,8 @@
+{
+  "name": "bloomfield",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
